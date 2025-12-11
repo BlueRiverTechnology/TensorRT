@@ -58,7 +58,7 @@ if is_standalone():
 
 setup(
     name=name,
-    version="##TENSORRT_VERSION##",
+    version="##TENSORRT_VERSION##+pro36652.1",
     description="A high performance deep learning inference library",
     long_description="A high performance deep learning inference library",
     author="NVIDIA",
